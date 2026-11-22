@@ -1,0 +1,36 @@
+{
+  "id": "neodex.themelave",
+  "name": "Thème Volcan",
+  "version": "1.0.0",
+  "author": "NDesumeur",
+  "icon": "icon.png",
+  "neobase": ">=4.1.0",
+  "neodex": ">=3.3.9",
+  "type": "theme",
+  "compatibility": [
+    "windows",
+    "linux",
+    "android"
+  ],
+  "mobile": true,
+  "system": false,
+  "dependencies": {},
+  "sdk": "2.1.0",
+  "permissions": [],
+  "description": "Obsidienne et lave : cadres qui rougeoient, titre en fusion, chaleur qui monte du bas de l’écran. Un thème de couleurs et de cadres pour NeoDex.",
+  "category": "Thèmes",
+  "themes": [
+    {
+      "id": "lave",
+      "name": "Volcan",
+      "style": "lave",
+      "hue": 10,
+      "sat": 40,
+      "accent": "#ff5a1f",
+      "light": "#ffc04d",
+      "third": "#ff2d2d",
+      "lift": 0.8,
+      "about": "Obsidienne et lave : cadres qui rougeoient, titre en fusion, chaleur qui monte du bas de l’écran."
+    }
+  ]
+}
