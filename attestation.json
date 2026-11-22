@@ -1,0 +1,9 @@
+{
+  "pluginId": "neodex.themelave",
+  "repo": "NDesumeur/neodex-plugin-theme-lave",
+  "version": "1.0.0",
+  "sha256": "aa4916c06eca482236770b0b110153a30aa5b2718dbf6c8951521d6daa96a7cb",
+  "approvedAt": "2026-11-22T19:05:25.611Z",
+  "neobase": ">=4.1.0",
+  "signature": "gpJkNCOI+i8Sgi6hDRhhrDrnpMg8zgDqF7jBJQLIiRV92AawSKtJ1EGdPe7Pj9ZRdMngizSnVRYuxNkKnoWKBg=="
+}
