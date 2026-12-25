@@ -1,7 +1,7 @@
 {
   "id": "neodex.themelave",
   "name": "Thème Volcan",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "NDesumeur",
   "icon": "icon.png",
   "neobase": ">=4.1.0",
@@ -30,7 +30,9 @@
       "light": "#ffc04d",
       "third": "#ff2d2d",
       "lift": 0.8,
-      "about": "Obsidienne et lave : cadres qui rougeoient, titre en fusion, chaleur qui monte du bas de l’écran."
+      "about": "Obsidienne et lave : cadres qui rougeoient, titre en fusion, chaleur qui monte du bas de l’écran.",
+      "css": "lave.css",
+      "taskbar": "lave-barre.css"
     }
   ]
 }
